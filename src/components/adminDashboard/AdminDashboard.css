@@ -1,0 +1,244 @@
+.admin-dashboard {
+  min-height: 100vh;
+  background: #f8fbff;
+  padding: 80px 7%;
+}
+
+.dashboard-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.dashboard-heading p {
+  color: #5b82b5;
+  font-size: 13px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.dashboard-heading h1 {
+  color: #1f2b3d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 52px;
+  font-weight: 400;
+  margin: 0 0 15px;
+}
+
+.dashboard-heading span {
+  color: #6482a8;
+  font-size: 17px;
+}
+
+/* ---------------- STATS ---------------- */
+
+.dashboard-stats {
+  max-width: 1200px;
+  margin: 0 auto 50px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: #ffffff;
+  border: 1px solid #dce6f0;
+
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stat-card span {
+  color: #7890aa;
+  font-size: 14px;
+}
+
+.stat-card strong {
+  color: #173b66;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 38px;
+  font-weight: 400;
+}
+
+/* ---------------- RECENT ORDERS ---------------- */
+
+.recent-orders {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  background: #ffffff;
+  border: 1px solid #dce6f0;
+}
+
+.recent-orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 28px 30px;
+
+  border-bottom: 1px solid #e4ebf2;
+}
+
+.recent-orders-header p {
+  color: #5b82b5;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin: 0 0 7px;
+}
+
+.recent-orders-header h2 {
+  color: #173b66;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.recent-orders-header a {
+  color: #4d80bb;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.recent-orders-header a:hover {
+  color: #173b66;
+}
+
+/* ---------------- ORDER ROW ---------------- */
+
+.recent-orders-list {
+  padding: 0 30px;
+}
+
+.recent-order {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.3fr 0.8fr;
+
+  align-items: center;
+  gap: 20px;
+
+  padding: 20px 0;
+
+  border-bottom: 1px solid #eef2f6;
+}
+
+.recent-order:last-child {
+  border-bottom: none;
+}
+
+.recent-order > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.recent-order strong {
+  color: #173b66;
+  font-size: 14px;
+}
+
+.recent-order > div span {
+  color: #7890aa;
+  font-size: 13px;
+}
+
+.recent-order-total {
+  color: #173b66;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.recent-order-status {
+  color: #4d80bb;
+  background: #edf5fc;
+
+  padding: 7px 10px;
+
+  font-size: 12px;
+
+  width: fit-content;
+}
+
+.recent-order-date {
+  color: #7890aa;
+  font-size: 13px;
+}
+
+/* ---------------- EMPTY ---------------- */
+
+.dashboard-empty {
+  text-align: center;
+  padding: 60px 30px;
+}
+
+.dashboard-empty h3 {
+  color: #173b66;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  font-weight: 400;
+  margin: 0 0 10px;
+}
+
+.dashboard-empty p {
+  color: #7890aa;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* ---------------- TABLET ---------------- */
+
+@media (max-width: 1000px) {
+  .dashboard-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .recent-order {
+    grid-template-columns: 1.5fr 1fr;
+  }
+
+  .recent-order-date {
+    text-align: left;
+  }
+}
+
+/* ---------------- MOBILE ---------------- */
+
+@media (max-width: 600px) {
+  .admin-dashboard {
+    padding: 60px 5%;
+  }
+
+  .dashboard-heading h1 {
+    font-size: 40px;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    padding: 24px;
+  }
+
+  .recent-orders-header {
+    padding: 24px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .recent-orders-list {
+    padding: 0 20px;
+  }
+
+  .recent-order {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 20px 0;
+  }
+}

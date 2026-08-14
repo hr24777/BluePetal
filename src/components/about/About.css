@@ -1,0 +1,78 @@
+.about {
+  min-height: calc(100vh - 80px);
+  background: #f8fbff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 7%;
+}
+
+.about-content {
+  max-width: 850px;
+  text-align: center;
+}
+
+.about-eyebrow {
+  color: #5b82b5;
+  font-size: 14px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.about-content h1 {
+  color: #1f2b3d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 54px;
+  line-height: 1.15;
+  font-weight: 400;
+  margin: 0 auto 30px;
+}
+
+.about-intro {
+  color: #5279a8;
+  font-size: 21px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.about-content > p:not(.about-eyebrow):not(.about-intro) {
+  color: #6482a8;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 720px;
+  margin: 0 auto 20px;
+}
+
+.about-signature {
+  margin-top: 45px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.about-signature span {
+  color: #123d70;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+}
+
+.about-signature small {
+  color: #6f8fb5;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 700px) {
+  .about {
+    padding: 70px 6%;
+  }
+
+  .about-content h1 {
+    font-size: 40px;
+  }
+
+  .about-intro {
+    font-size: 18px;
+  }
+}

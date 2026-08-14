@@ -1,0 +1,424 @@
+.checkout-page {
+  background: #f8fbff;
+  padding: 90px 7%;
+  min-height: 100vh;
+}
+
+
+/* ---------------- HEADING ---------------- */
+
+.checkout-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 60px;
+}
+
+.checkout-heading p {
+  color: #5b82b5;
+  font-size: 14px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin: 0 0 18px;
+}
+
+.checkout-heading h1 {
+  color: #1f2b3d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 52px;
+  font-weight: 400;
+  margin: 0 0 20px;
+}
+
+.checkout-heading span {
+  color: #6482a8;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+
+/* ---------------- MAIN LAYOUT ---------------- */
+
+.checkout-content {
+  max-width: 1250px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 50px;
+  align-items: start;
+}
+
+
+/* ---------------- FORM ---------------- */
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.checkout-section {
+  background: #ffffff;
+  border: 1px solid #dce6f0;
+  padding: 35px;
+}
+
+.checkout-section h2 {
+  color: #173b66;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 400;
+  margin: 0 0 30px;
+}
+
+
+/* ---------------- FORM FIELDS ---------------- */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 22px;
+}
+
+.form-group:last-child {
+  margin-bottom: 0;
+}
+
+.form-group label {
+  color: #304866;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 14px 16px;
+
+  border: 1px solid #d5e0ec;
+  background: #fbfdff;
+
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  color: #26384f;
+
+  outline: none;
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.form-group input::placeholder {
+  color: #9aaabd;
+}
+
+.form-group input:focus {
+  border-color: #6b94c4;
+  box-shadow: 0 0 0 3px rgba(107, 148, 196, 0.1);
+}
+
+
+/* ---------------- FORM ROW ---------------- */
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+
+/* Three fields for city/state/pincode */
+
+.checkout-section:nth-child(2) .form-row {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+
+/* ---------------- PAYMENT ---------------- */
+
+.payment-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+
+  padding: 18px;
+
+  border: 1px solid #dce6f0;
+  background: #fbfdff;
+
+  margin-bottom: 14px;
+
+  cursor: pointer;
+}
+
+.payment-option:last-child {
+  margin-bottom: 0;
+}
+
+.payment-option input {
+  margin-top: 4px;
+  accent-color: #5f86b8;
+}
+
+.payment-option span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.payment-option strong {
+  color: #243c59;
+  font-size: 15px;
+}
+
+.payment-option small {
+  color: #7890aa;
+  font-size: 13px;
+}
+
+
+/* ---------------- ORDER SUMMARY ---------------- */
+
+.checkout-summary {
+  background: #ffffff;
+  border: 1px solid #dce6f0;
+
+  padding: 32px;
+
+  position: sticky;
+  top: 110px;
+}
+
+.checkout-summary h2 {
+  color: #173b66;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 400;
+
+  margin: 0 0 28px;
+}
+
+
+/* ---------------- PRODUCTS ---------------- */
+
+.checkout-product {
+  display: grid;
+  grid-template-columns: 65px 1fr auto;
+  gap: 14px;
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.checkout-product img {
+  width: 65px;
+  height: 65px;
+
+  object-fit: cover;
+
+  border: 1px solid #dce6f0;
+}
+
+.checkout-product h3 {
+  color: #243c59;
+  font-size: 15px;
+  font-weight: 600;
+
+  margin: 0 0 6px;
+}
+
+.checkout-product p {
+  color: #7b91aa;
+  font-size: 13px;
+
+  margin: 0;
+}
+
+.checkout-product > span {
+  color: #173b66;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+
+/* ---------------- SUMMARY ---------------- */
+
+.checkout-divider {
+  height: 1px;
+  background: #e1e8f0;
+  margin: 22px 0;
+}
+
+.checkout-total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  color: #6682a5;
+  font-size: 14px;
+
+  margin-bottom: 13px;
+}
+
+.checkout-total-row span:last-child {
+  text-align: right;
+}
+
+.checkout-final-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  color: #173b66;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+
+/* ---------------- PLACE ORDER ---------------- */
+
+.place-order-button {
+  width: 100%;
+
+  margin-top: 28px;
+  padding: 16px;
+
+  border: none;
+
+  background: #638abc;
+  color: #ffffff;
+
+  font-size: 16px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.place-order-button:hover {
+  background: #4d75a7;
+  transform: translateY(-2px);
+}
+
+
+/* ---------------- BACK TO CART ---------------- */
+
+.back-to-cart {
+  display: block;
+
+  margin-top: 18px;
+
+  text-align: center;
+
+  color: #4d80bb;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.back-to-cart:hover {
+  color: #173b66;
+}
+
+
+/* ---------------- TABLET ---------------- */
+
+@media (max-width: 1000px) {
+  .checkout-content {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout-summary {
+    position: static;
+  }
+}
+
+
+/* ---------------- MOBILE ---------------- */
+
+@media (max-width: 600px) {
+  .checkout-page {
+    padding: 60px 5%;
+  }
+
+  .checkout-heading h1 {
+    font-size: 38px;
+  }
+
+  .checkout-heading span {
+    font-size: 16px;
+  }
+
+  .checkout-section {
+    padding: 25px 20px;
+  }
+
+  .checkout-section h2 {
+    font-size: 24px;
+  }
+
+  .form-row,
+  .checkout-section:nth-child(2) .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .checkout-summary {
+    padding: 25px 20px;
+  }
+
+  .checkout-product {
+    grid-template-columns: 55px 1fr auto;
+  }
+
+  .checkout-product img {
+    width: 55px;
+    height: 55px;
+  }
+}
+.checkout-products {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.checkout-product {
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 0;
+}
+
+.checkout-product img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  display: block;
+  border: 1px solid #dce6f0;
+  background: #f3f7fb;
+}
+
+.checkout-product h3 {
+  margin: 0 0 6px;
+  color: #173b66;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+}
+
+.checkout-product p {
+  margin: 0;
+  color: #6682a5;
+  font-size: 14px;
+}
+
+.checkout-product > span {
+  color: #173b66;
+  font-weight: 600;
+  white-space: nowrap;
+}

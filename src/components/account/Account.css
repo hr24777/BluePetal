@@ -1,0 +1,217 @@
+.account-page {
+  min-height: calc(100vh - 80px);
+  background: #f8fbff;
+
+  padding: 90px 7%;
+}
+
+.account-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 60px;
+}
+
+.account-eyebrow {
+  color: #5b82b5;
+  font-size: 13px;
+  letter-spacing: 4px;
+  font-weight: 600;
+
+  margin: 0 0 15px;
+}
+
+.account-heading h1 {
+  color: #1f2b3d;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 48px;
+  font-weight: 400;
+
+  margin: 0 0 18px;
+}
+
+.account-heading span {
+  color: #7189a5;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.account-content {
+  max-width: 1100px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.account-card {
+  background: #ffffff;
+  border: 1px solid #dce6f0;
+
+  padding: 35px;
+}
+
+.account-card-heading {
+  border-bottom: 1px solid #e4ebf2;
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+}
+
+.account-card-heading p {
+  color: #5b82b5;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 600;
+
+  margin: 0 0 8px;
+}
+
+.account-card-heading h2 {
+  color: #173b66;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 400;
+
+  margin: 0;
+}
+
+.account-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.account-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.account-detail span {
+  color: #8297ad;
+  font-size: 13px;
+}
+
+.account-detail strong {
+  color: #304b6a;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.account-empty-orders {
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.account-order-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.account-empty-orders h3 {
+  color: #173b66;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 400;
+
+  margin: 0 0 10px;
+}
+
+.account-empty-orders p {
+  color: #7189a5;
+  font-size: 14px;
+  line-height: 1.6;
+
+  max-width: 300px;
+  margin: 0 auto 20px;
+}
+
+.account-empty-orders a {
+  color: #4d80bb;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.account-empty-orders a:hover {
+  color: #173b66;
+}
+
+.account-logout {
+  display: block;
+
+  margin: 40px auto 0;
+
+  padding: 13px 30px;
+
+  background: transparent;
+  border: 1px solid #c9d8e6;
+
+  color: #4d6b8b;
+
+  font-size: 14px;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.account-logout:hover {
+  background: #173b66;
+  border-color: #173b66;
+  color: #ffffff;
+}
+
+.account-login-message {
+  max-width: 500px;
+  margin: 80px auto;
+
+  background: #ffffff;
+  border: 1px solid #dce6f0;
+
+  text-align: center;
+
+  padding: 50px 30px;
+}
+
+.account-login-message h1 {
+  color: #173b66;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 38px;
+  font-weight: 400;
+
+  margin: 0 0 15px;
+}
+
+.account-login-message p {
+  color: #7189a5;
+  margin: 0 0 25px;
+}
+
+.account-login-message a {
+  color: #4d80bb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .account-page {
+    padding: 60px 20px;
+  }
+
+  .account-heading h1 {
+    font-size: 38px;
+  }
+
+  .account-content {
+    grid-template-columns: 1fr;
+  }
+
+  .account-card {
+    padding: 28px 22px;
+  }
+}
