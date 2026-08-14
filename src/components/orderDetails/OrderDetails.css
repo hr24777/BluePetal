@@ -1,0 +1,238 @@
+.order-details-page {
+  min-height: 100vh;
+  padding: 80px 7%;
+  background: #f7faff;
+}
+
+.order-details-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.order-details-heading p {
+  margin: 0 0 12px;
+  color: #6388b8;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.order-details-heading h1 {
+  margin: 0 0 14px;
+  color: #173d69;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 48px;
+  font-weight: 400;
+}
+
+.order-details-heading span {
+  color: #6f8cac;
+  font-size: 17px;
+}
+
+.order-details-content {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.order-main-card {
+  background: #ffffff;
+  border: 1px solid #dce6f0;
+  padding: 34px;
+}
+
+.order-top {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid #e2eaf2;
+}
+
+.order-top div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.order-top span {
+  color: #7892b0;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.order-top strong {
+  color: #173d69;
+  font-size: 15px;
+}
+
+.order-section {
+  padding: 30px 0;
+  border-bottom: 1px solid #e2eaf2;
+}
+
+.order-section h2 {
+  margin: 0 0 22px;
+  color: #173d69;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.order-products {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.order-product {
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  align-items: center;
+  gap: 20px;
+}
+
+.order-product img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 1px solid #dce6f0;
+}
+
+.order-product-info h3 {
+  margin: 0 0 7px;
+  color: #173d69;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.order-product-info p {
+  margin: 0;
+  color: #7892b0;
+  font-size: 14px;
+}
+
+.order-product > strong {
+  color: #173d69;
+  font-size: 16px;
+}
+
+.delivery-address {
+  color: #587492;
+  line-height: 1.7;
+}
+
+.delivery-address strong {
+  color: #173d69;
+  font-size: 16px;
+}
+
+.delivery-address p {
+  margin: 3px 0;
+}
+
+.payment-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.payment-info span {
+  color: #7892b0;
+}
+
+.payment-info strong {
+  color: #173d69;
+}
+
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 28px;
+}
+
+.order-total span {
+  color: #173d69;
+  font-size: 18px;
+}
+
+.order-total strong {
+  color: #173d69;
+  font-size: 26px;
+}
+
+.back-to-orders {
+  display: block;
+  width: fit-content;
+  margin: 30px auto 0;
+  color: #547ead;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.back-to-orders:hover {
+  text-decoration: underline;
+}
+
+.order-details-message {
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 50px;
+  background: #ffffff;
+  border: 1px solid #dce6f0;
+  text-align: center;
+}
+
+.order-details-message h1 {
+  color: #173d69;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+
+.order-details-message p {
+  color: #7892b0;
+}
+
+.order-details-message a {
+  color: #547ead;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .order-details-page {
+    padding: 50px 20px;
+  }
+
+  .order-details-heading h1 {
+    font-size: 38px;
+  }
+
+  .order-main-card {
+    padding: 22px;
+  }
+
+  .order-top {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .order-product {
+    grid-template-columns: 65px 1fr;
+  }
+
+  .order-product img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .order-product > strong {
+    grid-column: 2;
+  }
+
+  .payment-info {
+    gap: 15px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

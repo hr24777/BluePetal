@@ -215,3 +215,132 @@
     padding: 28px 22px;
   }
 }
+.account-orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.account-order {
+  border: 1px solid #dce6f0;
+  background: #ffffff;
+  padding: 24px;
+}
+
+.account-order-header {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e5edf5;
+}
+
+.account-order-header div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.account-order-header span {
+  color: #7892b0;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.account-order-header strong {
+  color: #173d69;
+  font-size: 14px;
+}
+
+.account-order-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px 0;
+}
+
+.account-order-item {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  align-items: center;
+  gap: 16px;
+}
+
+.account-order-item img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  display: block;
+  border: 1px solid #dce6f0;
+}
+
+.account-order-item h4 {
+  margin: 0 0 5px;
+  color: #173d69;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.account-order-item p {
+  margin: 0;
+  color: #7892b0;
+  font-size: 13px;
+}
+
+.account-order-item > strong {
+  color: #173d69;
+  font-size: 15px;
+}
+
+.account-order-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 18px;
+  border-top: 1px solid #e5edf5;
+  color: #173d69;
+}
+
+.account-order-total strong {
+  font-size: 20px;
+}
+
+@media (max-width: 600px) {
+  .account-order-header {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .account-order {
+    padding: 18px;
+  }
+
+  .account-order-item {
+    grid-template-columns: 55px 1fr;
+  }
+
+  .account-order-item img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .account-order-item > strong {
+    grid-column: 2;
+  }
+}
+.view-order-button {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 10px 18px;
+  border: 1px solid #6f91b8;
+  color: #547ead;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.view-order-button:hover {
+  background: #547ead;
+  color: #ffffff;
+}

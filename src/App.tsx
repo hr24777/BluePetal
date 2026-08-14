@@ -16,6 +16,7 @@ import AdminOrders from "./components/admin/AdminOrders";
 import AdminDashboard from "./components/adminDashboard/AdminDashboard";
 import Login from "./components/auth/Login";
 import Account from "./components/account/Account";
+import OrderDetails from "./components/orderDetails/OrderDetails";
 import "./App.css";
 
 function Home() {
@@ -48,6 +49,8 @@ function App() {
           <Route path="/admin" element={<AdminDashboard />} />
           <Route path="/login" element={<Login />} />
           <Route path="/account" element={<Account />} />
+          <Route path="/order/:orderId" element={<OrderDetails />}
+/>
         </Routes>
       </main>
     </>
